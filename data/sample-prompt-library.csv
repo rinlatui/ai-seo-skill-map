@@ -1,0 +1,3 @@
+Prompt Name,Use Case,Input Needed,Expected Output
+Search Intent Classifier,Intent analysis,Keyword,"Intent, user problem, page type"
+GEO Auditor,GEO review,Page content,Score and fixes
